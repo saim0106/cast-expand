@@ -35,6 +35,14 @@
 
 英語の概要は [README.md](README.md) をご覧ください。
 
+## 実例
+
+同梱サンプル cast（騎士アリア height 4 × 魔法使いミオ height 2）と Cast Expand ノード自体で生成した例です（モデル: Nova Anime AM v8）。テンプレートと展開後プロンプトの全文は英語版 README の Examples 節にあります。
+
+![頭撫での例](examples/example_headpat.png)
+![おんぶの例](examples/example_piggyback.png)
+![食べさせ合いの例](examples/example_feeding.png)
+
 ## ライセンス
 
 MIT

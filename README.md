@@ -62,6 +62,45 @@ measured results.
 - Expansion errors (unknown id, no distinct assignment, unclosed `@if`)
   raise loudly instead of silently generating from a raw template.
 
+## Examples
+
+Generated with the bundled sample cast (`examples/cast.yaml`: Aria the
+knight, height 4; Mio the mage, height 2) on Nova Anime AM v8, through the
+Cast Expand node itself.
+
+Template (fixed-casting variant of `examples/headpat.tmpl`):
+
+```
+@left = aria
+@right = mio
+masterpiece, best quality, score_7, safe, {left.cast} {right.cast} headpat. The girl on the left raises her right arm and rests her open palm flat on top of the head of the girl on the right, her fingers spread over the hair, patting it in a gentle rhythm.
+@if left.height > right.height
+The taller girl on the left bends slightly at the waist to reach down to the shorter girl's head.
+@endif
+The girl on the right flinches, her eyes wide and her mouth open in surprise, looking up at the hand above her.
+```
+
+Expands to (note the `@if` branch is included because Aria is taller):
+
+```
+masterpiece, best quality, score_7, safe, On the left, Aria the knight, silver hair, long straight hair, blue eyes, white and gold armor, blue cape. On the right, Mio the mage, brown hair, shoulder-length wavy hair, green eyes, cream robe, wooden staff. headpat. The girl on the left raises her right arm and rests her open palm flat on top of the head of the girl on the right, her fingers spread over the hair, patting it in a gentle rhythm.
+The taller girl on the left bends slightly at the waist to reach down to the shorter girl's head.
+The girl on the right flinches, her eyes wide and her mouth open in surprise, looking up at the hand above her.
+```
+
+![Headpat example](examples/example_headpat.png)
+
+The same cast with `examples/piggyback.tmpl` (the knight carries the mage —
+her hands hooked under the rider's knees, the rider's chin resting on her
+shoulder):
+
+![Piggyback example](examples/example_piggyback.png)
+
+And a feeding scene (the cone stays in the actor's hand because the template
+specifies her hand, arm and tilt — see the manual's body-mechanics rule):
+
+![Feeding example](examples/example_feeding.png)
+
 ## Install
 
 ### ComfyUI
