@@ -39,6 +39,23 @@
 
 同梱サンプル cast（騎士アリア height 4 × 魔法使いミオ height 2）と Cast Expand ノード自体で生成した例です（モデル: Nova Anime AM v8）。テンプレートと展開後プロンプトの全文は英語版 README の Examples 節にあります。
 
+cast.yaml の基本形はこれだけです（`examples/cast.yaml` そのまま）:
+
+```yaml
+aria:
+  name: "Aria the knight"
+  look: "silver hair, long straight hair, blue eyes, white and gold armor, blue cape"
+  height: 4
+mio:
+  name: "Mio the mage"
+  look: "brown hair, shoulder-length wavy hair, green eyes, cream robe, wooden staff"
+  height: 2
+sana:
+  name: "Sana the shrine maiden"
+  look: "black hair, hime cut, red eyes, white and red shrine maiden outfit, long sleeves"
+  height: 3
+```
+
 ![頭撫での例](examples/example_headpat.png)
 ![おんぶの例](examples/example_piggyback.png)
 ![食べさせ合いの例](examples/example_feeding.png)

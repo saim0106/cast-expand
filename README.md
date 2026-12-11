@@ -62,6 +62,26 @@ measured results.
 - Expansion errors (unknown id, no distinct assignment, unclosed `@if`)
   raise loudly instead of silently generating from a raw template.
 
+## Cast file
+
+One flat record per character — `name`, `look`, `height` (only used by
+`@if` comparisons). This is the bundled `examples/cast.yaml`:
+
+```yaml
+aria:
+  name: "Aria the knight"
+  look: "silver hair, long straight hair, blue eyes, white and gold armor, blue cape"
+  height: 4
+mio:
+  name: "Mio the mage"
+  look: "brown hair, shoulder-length wavy hair, green eyes, cream robe, wooden staff"
+  height: 2
+sana:
+  name: "Sana the shrine maiden"
+  look: "black hair, hime cut, red eyes, white and red shrine maiden outfit, long sleeves"
+  height: 3
+```
+
 ## Examples
 
 Generated with the bundled sample cast (`examples/cast.yaml`: Aria the
