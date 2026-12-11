@@ -1,6 +1,7 @@
 # Sample character records for Cast Expand.
 # Flat YAML subset: each top-level key is a character id with name / look / height.
-# height: relative size as an integer (larger = taller). Only used by @if comparisons.
+# height: relative height on an arbitrary integer scale (larger = taller).
+# Never written into the prompt; only used by @if comparisons (e.g. taller vs shorter).
 aria:
   name: "Aria the knight"
   look: "silver hair, long straight hair, blue eyes, white and gold armor, blue cape"

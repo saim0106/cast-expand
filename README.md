@@ -82,6 +82,13 @@ sana:
   height: 3
 ```
 
+Field notes: `look` is pasted verbatim into the cast sentence. `height` is
+a **relative height on an arbitrary integer scale** (larger = taller). It
+is never written into the prompt — it exists only so `@if` can compare two
+characters, e.g. `@if left.height > right.height` adds a "bends down to
+reach" sentence only when the actor is taller. Any consistent scale works;
+the sample uses 2–4.
+
 ## Examples
 
 Generated with the bundled sample cast (`examples/cast.yaml`: Aria the
@@ -110,11 +117,12 @@ The girl on the right flinches, her eyes wide and her mouth open in surprise, lo
 
 ![Headpat example](examples/example_headpat.png)
 
-The same cast with `examples/piggyback.tmpl` (the knight carries the mage —
-her hands hooked under the rider's knees, the rider's chin resting on her
-shoulder):
+A three-person scene with `examples/chain.tmpl`: the knight pats the
+mage's head, the mage flinches in surprise, and the shrine maiden on the
+right laughs behind her hand. Each reaction lives in that person's own
+sentence, and `center` works exactly like `left` / `right`:
 
-![Piggyback example](examples/example_piggyback.png)
+![Three-person head-pat chain](examples/example_chain.png)
 
 And a feeding scene (the cone stays in the actor's hand because the template
 specifies her hand, arm and tilt — see the manual's body-mechanics rule):
@@ -151,7 +159,7 @@ downstream; the Cast Expand node itself outputs a plain string.)
    with your characters — `examples/cast.yaml` is the reference; editing it
    after copying has no effect on the installed copies.
 2. Copy a template from `examples/` (`headpat.tmpl`, `piggyback.tmpl`,
-   `feeding.tmpl`) into the prompt / node.
+   `feeding.tmpl`, `chain.tmpl`) into the prompt / node.
 3. Generate. Expansion happens once per generation call — once per input
    image in Forge Neo's img2img batch mode — and one call shares one
    casting across its images, while dynamic-prompts draws still vary per

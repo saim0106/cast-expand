@@ -56,8 +56,10 @@ sana:
   height: 3
 ```
 
+※ `height` は**相対的な背の高さを表す整数**です（大きいほど高い）。プロンプトには出力されず、`@if left.height > right.height` のような条件分岐専用です（例: 背の高い側だけ「屈んで手を伸ばす」文を出す）。尺度は任意で、キャラ間で揃っていれば何でも構いません（サンプルは 2〜4）。
+
 ![頭撫での例](examples/example_headpat.png)
-![おんぶの例](examples/example_piggyback.png)
+![3人頭撫でチェーンの例](examples/example_chain.png)
 ![食べさせ合いの例](examples/example_feeding.png)
 
 ## ライセンス
